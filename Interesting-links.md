@@ -1,11 +1,11 @@
 # page with interesting links, repos and tutorials etc.
 
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [https://github.com/michelepatrassi/ng-starter](https://github.com/michelepatrassi/ng-starter)
+- [https://github.com/gagle/angular-starter](https://github.com/gagle/angular-starter)
+- [https://github.com/alexcamachogz/basic-angular-project](https://github.com/alexcamachogz/basic-angular-project)
+- [https://github.com/rubengglez/cv](https://github.com/rubengglez/cv)
+- [https://github.com/dm-grinko/angular-eslint-prettier](https://github.com/dm-grinko/angular-eslint-prettier)
+- [https://github.com/angular-eslint/angular-eslint](https://github.com/angular-eslint/angular-eslint)
 - []()
 - []()
 - []()
